@@ -79,3 +79,7 @@
 - проверка контрагентов: Rusprofile;
 - исполнители: Профи.ру, YouDo;
 - публикации: vc.ru, Дзен, Teletype, Пикабу, Хабр, отраслевые медиа.
+
+## Готовый инструмент аудита
+
+[zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) (MIT) — скиллы для Claude Code: `/geo audit <сайт>` проверяет доступ ботов нейросетей, llms.txt, разметку schema, цитируемость текстов и собирает отчёт. Под Google, ChatGPT, Perplexity и Gemini, Алису не проверяет. Установка по шагам — в [`0-старт-для-новичка.md`](../0-старт-для-новичка.md#шаг-7-geo-аудит-сайта-geo-seo-claude).
